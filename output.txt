@@ -1,0 +1,28 @@
+Lexeme		Token
+--------------------------
+int            	keyword
+main           	identifier
+int            	keyword
+num1           	identifier
+num2           	identifier
+sum            	identifier
+"Enter first number: "	string literal
+"Enter first number: "	identifier
+"%d"           	string literal
+"%d"           	identifier
+num1           	identifier
+"Enter second number: "	string literal
+"Enter second number: "	identifier
+"%d"           	string literal
+"%d"           	identifier
+num2           	identifier
+sum            	identifier
+=		operator
+num1           	identifier
++		operator
+num2           	identifier
+"Sum = %d\n"   	string literal
+"Sum = %d\n"   	identifier
+sum            	identifier
+return         	keyword
+0              	number
